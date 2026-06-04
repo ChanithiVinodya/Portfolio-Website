@@ -15,7 +15,7 @@ const Footer = () => {
           </motion.div>
 
           <div className="text-slate-500 dark:text-slate-400 text-sm text-center md:text-right">
-            <p>© {new Date().getFullYear()} All rights reserved. Designed & Built with ❤️ by Chanithi.</p>
+            <p>© {new Date().getFullYear()} All rights reserved. Designed & Built by Chanithi.</p>
             <p className="mt-1">Crafted with React, Tailwind & Framer Motion.</p>
           </div>
         </div>

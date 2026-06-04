@@ -47,7 +47,7 @@ const Experience = () => {
           viewport={{ once: true }}
           className="text-center mb-20"
         >
-          <h2 className="text-4xl md:text-5xl font-display font-bold mb-4">Building My Future</h2>
+          <h2 className="text-4xl md:text-5xl font-display font-bold mb-4 text-slate-900 dark:text-slate-50">Building My Future</h2>
           <div className="w-20 h-1.5 bg-gradient-to-r from-lavender-400 to-mutedBlue-400 mx-auto rounded-full" />
         </motion.div>
 
@@ -69,7 +69,7 @@ const Experience = () => {
                 <exp.icon className="w-8 h-8 text-slate-700 dark:text-lavender-400" />
               </div>
 
-              <div className="glass-card p-8 flex-1 group-hover:bg-white/80 transition-colors">
+              <div className="glass-card p-8 flex-1 group-hover:bg-white/80 dark:group-hover:bg-slate-800 transition-colors">
                 <div className="flex flex-col md:flex-row md:items-center justify-between mb-4 gap-2">
                   <h3 className="text-2xl font-display font-bold text-slate-800 dark:text-slate-100">{exp.title}</h3>
                   <span className="px-4 py-1 rounded-full bg-lavender-50 dark:bg-slate-800 text-lavender-600 dark:text-lavender-300 text-sm font-semibold">
