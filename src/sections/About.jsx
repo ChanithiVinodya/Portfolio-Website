@@ -4,14 +4,14 @@ import { Code2, Brain, Layout, Award } from 'lucide-react';
 
 const About = () => {
   const stats = [
-    { label: 'Projects Completed', value: '15+', icon: Award },
+    { label: 'Projects Completed', value: '6+', icon: Award },
     { label: 'Technologies Learned', value: '12+', icon: Code2 },
   ];
 
   return (
     <section id="about" className="py-24 px-6 relative">
       <div className="container mx-auto">
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -32,7 +32,7 @@ const About = () => {
               Transforming Complex Problems into <span className="text-gradient">Elegant Solutions</span>
             </h3>
             <p className="text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
-              I am a final-year Software Engineering student driven by a curiosity for how things work and a passion for creating meaningful digital experiences. My journey is fueled by a blend of technical rigour and creative design.
+              I am a Third-year Software Engineering student driven by a curiosity for how things work and a passion for creating meaningful digital experiences. My journey is fueled by a blend of technical rigour and creative design.
             </p>
             <p className="text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
               I specialize in full-stack development, with a deep interest in AI applications and intuitive UI/UX design. I believe that technology should not only be functional but also beautiful and accessible.
@@ -57,15 +57,15 @@ const About = () => {
           >
             <div className="aspect-square rounded-3xl overflow-hidden glass p-4 relative group">
               <div className="absolute inset-0 bg-gradient-to-tr from-lavender-200 to-softPink-200 opacity-20 group-hover:opacity-40 transition-opacity" />
-              <img 
-                src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=2070&auto=format&fit=crop" 
-                alt="Working" 
+              <img
+                src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=2070&auto=format&fit=crop"
+                alt="Working"
                 className="w-full h-full object-cover rounded-2xl shadow-inner"
               />
             </div>
-            
+
             {/* Overlay Cards */}
-            <motion.div 
+            <motion.div
               animate={{ y: [0, -10, 0] }}
               transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
               className="absolute -top-6 -right-6 glass-card p-4 flex items-center gap-3 backdrop-blur-xl"
@@ -79,7 +79,7 @@ const About = () => {
               </div>
             </motion.div>
 
-            <motion.div 
+            <motion.div
               animate={{ y: [0, 10, 0] }}
               transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
               className="absolute -bottom-6 -left-6 glass-card p-4 flex items-center gap-3"
