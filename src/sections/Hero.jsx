@@ -33,19 +33,19 @@ const Hero = () => {
 
         <motion.h1
           variants={itemVariants}
-          className="text-5xl md:text-8xl font-display font-bold leading-tight mb-6"
+          className="text-5xl md:text-8xl font-display font-bold leading-tight mb-6 text-slate-900 dark:text-white"
         >
           Hi, I’m <span className="text-gradient">Chanithi Vinodya</span>
         </motion.h1>
 
-        <motion.h2 variants={itemVariants} className="text-xl md:text-3xl font-display font-medium text-slate-600 dark:text-slate-400 mb-8 max-w-3xl mx-auto">
+        <motion.h2 variants={itemVariants} className="text-xl md:text-3xl font-display font-medium text-slate-600 dark:text-slate-200 mb-8 max-w-3xl mx-auto">
           Software Engineering Undergraduate
-          <span className="block mt-4 text-lg md:text-xl font-normal text-slate-500 dark:text-slate-500">
+          <span className="block mt-4 text-lg md:text-xl font-normal text-slate-500 dark:text-slate-400">
             Full Stack Developer | Mobile App Developer | AI Enthusiast
           </span>
         </motion.h2>
 
-        <motion.p variants={itemVariants} className="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto mb-12 text-lg leading-relaxed">
+        <motion.p variants={itemVariants} className="text-slate-600 dark:text-slate-300 max-w-2xl mx-auto mb-12 text-lg leading-relaxed">
           Crafting digital experiences that merge elegance with machine intelligence. I build seamless, user-centric applications from vision to reality.
         </motion.p>
 

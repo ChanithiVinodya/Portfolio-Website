@@ -17,7 +17,7 @@ const About = () => {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl md:text-5xl font-display font-bold mb-4">About Me</h2>
+          <h2 className="text-4xl md:text-5xl font-display font-bold mb-4 text-slate-900 dark:text-slate-50">About Me</h2>
           <div className="w-20 h-1.5 bg-gradient-to-r from-lavender-400 to-softPink-400 mx-auto rounded-full" />
         </motion.div>
 
@@ -28,13 +28,13 @@ const About = () => {
             viewport={{ once: true }}
             className="space-y-6"
           >
-            <h3 className="text-3xl font-display font-semibold text-slate-800 dark:text-slate-200">
+            <h3 className="text-3xl font-display font-semibold text-slate-800 dark:text-slate-100">
               Transforming Complex Problems into <span className="text-gradient">Elegant Solutions</span>
             </h3>
-            <p className="text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
+            <p className="text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
               I am a Third-year Software Engineering student driven by a curiosity for how things work and a passion for creating meaningful digital experiences. My journey is fueled by a blend of technical rigour and creative design.
             </p>
-            <p className="text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
+            <p className="text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
               I specialize in full-stack development, with a deep interest in AI applications and intuitive UI/UX design. I believe that technology should not only be functional but also beautiful and accessible.
             </p>
 
@@ -74,22 +74,22 @@ const About = () => {
                 <Brain className="text-softPink-500 w-6 h-6" />
               </div>
               <div>
-                <div className="text-xs text-slate-500 font-medium">Focused on</div>
-                <div className="text-sm font-bold">AI & ML</div>
+                <div className="text-xs text-slate-500 dark:text-slate-400 font-medium lowercase">Focused on</div>
+                <div className="text-sm font-bold text-slate-800 dark:text-slate-100">AI & ML</div>
               </div>
             </motion.div>
 
             <motion.div
               animate={{ y: [0, 10, 0] }}
               transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
-              className="absolute -bottom-6 -left-6 glass-card p-4 flex items-center gap-3"
+              className="absolute -bottom-6 -left-6 glass-card p-4 flex items-center gap-3 shadow-xl"
             >
-              <div className="w-10 h-10 bg-lavender-100 rounded-full flex items-center justify-center">
+              <div className="w-10 h-10 bg-lavender-100 dark:bg-lavender-900/30 rounded-full flex items-center justify-center">
                 <Layout className="text-lavender-500 w-6 h-6" />
               </div>
               <div>
-                <div className="text-xs text-slate-500 font-medium">Expertise in</div>
-                <div className="text-sm font-bold">UI/UX Design</div>
+                <div className="text-xs text-slate-500 dark:text-slate-400 font-medium lowercase">Expertise in</div>
+                <div className="text-sm font-bold text-slate-800 dark:text-slate-100">UI/UX Design</div>
               </div>
             </motion.div>
           </motion.div>

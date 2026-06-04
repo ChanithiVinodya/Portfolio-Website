@@ -27,7 +27,7 @@ const Skills = () => {
           viewport={{ once: true }}
           className="text-center mb-20"
         >
-          <h2 className="text-4xl md:text-5xl font-display font-bold mb-4">Tech Stack</h2>
+          <h2 className="text-4xl md:text-5xl font-display font-bold mb-4 text-slate-900 dark:text-slate-50">Tech Stack</h2>
           <div className="w-20 h-1.5 bg-gradient-to-r from-softPink-400 to-mutedBlue-400 mx-auto rounded-full" />
         </motion.div>
 
