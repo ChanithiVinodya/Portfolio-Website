@@ -1,4 +1,4 @@
-<img width="1694" height="955" alt="image" src="https://github.com/user-attachments/assets/f7483b5d-bd08-40b7-a9e6-d85fb08154d1" /># Chanithi Vinodya – Portfolio Website
+# Chanithi Vinodya – Portfolio Website
 
 A modern, visually immersive portfolio website built to showcase my work, skills, and projects as a Software Engineering undergraduate.
 
@@ -75,8 +75,10 @@ http://localhost:5173
 * Improve accessibility and performance optimization
 
 ## Screen Shots
-<img width="1912" height="1012" alt="image" src="https://github.com/user-attachments/assets/5e1537ce-f594-406d-b443-9531f98747ec" /> <img width="1716" height="912" alt="image" src="https://github.com/user-attachments/assets/53fc4e57-87d7-4af6-8493-04f1f9332258" />
-<img width="1812" height="1004" alt="image" src="https://github.com/user-attachments/assets/293ded00-567f-47b1-8c30-55d34ed594a9" /> <img width="1694" height="955" alt="image" src="https://github.com/user-attachments/assets/7d87cc22-a7d8-4963-8f09-3fc51beffbe7" />
+<img width="1912" height="1012" alt="image" src="https://github.com/user-attachments/assets/5e1537ce-f594-406d-b443-9531f98747ec" /> 
+<img width="1716" height="912" alt="image" src="https://github.com/user-attachments/assets/53fc4e57-87d7-4af6-8493-04f1f9332258" />
+<img width="1812" height="1004" alt="image" src="https://github.com/user-attachments/assets/293ded00-567f-47b1-8c30-55d34ed594a9" /> 
+<img width="1694" height="955" alt="image" src="https://github.com/user-attachments/assets/7d87cc22-a7d8-4963-8f09-3fc51beffbe7" />
 
 
 
