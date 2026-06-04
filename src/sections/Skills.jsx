@@ -3,25 +3,25 @@ import { motion } from 'framer-motion';
 
 const Skills = () => {
   const skills = [
-    { name: 'Java', level: 90, color: '#f89820' },
-    { name: 'Python', level: 85, color: '#3776ab' },
-    { name: 'JavaScript', level: 95, color: '#f7df1e' },
-    { name: 'React', level: 92, color: '#61dafb' },
-    { name: 'React Native', level: 88, color: '#61dafb' },
-    { name: 'Node.js', level: 85, color: '#339933' },
-    { name: 'Spring Boot', level: 80, color: '#6db33f' },
-    { name: 'MySQL', level: 82, color: '#4479a1' },
-    { name: 'MongoDB', level: 85, color: '#47a248' },
-    { name: 'Firebase', level: 88, color: '#ffca28' },
-    { name: 'Docker', level: 75, color: '#2496ed' },
-    { name: 'Git', level: 90, color: '#f05032' },
-    { name: 'REST APIs', level: 95, color: '#005571' },
+    { name: 'Java', level: 90, color: '#007396', slug: 'java' },
+    { name: 'Python', level: 85, color: '#3776ab', slug: 'python' },
+    { name: 'JavaScript', level: 95, color: '#f7df1e', slug: 'javascript' },
+    { name: 'React', level: 92, color: '#61dafb', slug: 'react' },
+    { name: 'React Native', level: 88, color: '#61dafb', slug: 'react' },
+    { name: 'Node.js', level: 85, color: '#339933', slug: 'nodedotjs' },
+    { name: 'Spring Boot', level: 80, color: '#6db33f', slug: 'springboot' },
+    { name: 'MySQL', level: 82, color: '#4479a1', slug: 'mysql' },
+    { name: 'MongoDB', level: 85, color: '#47a248', slug: 'mongodb' },
+    { name: 'Firebase', level: 88, color: '#ffca28', slug: 'firebase' },
+    { name: 'Docker', level: 75, color: '#2496ed', slug: 'docker' },
+    { name: 'Git', level: 90, color: '#f05032', slug: 'git' },
+    { name: 'REST APIs', level: 95, color: '#005571', slug: 'insomnia' },
   ];
 
   return (
     <section id="skills" className="py-24 px-6 relative overflow-hidden">
       <div className="container mx-auto">
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -42,19 +42,29 @@ const Skills = () => {
               whileHover={{ y: -10, rotate: 2 }}
               className="glass-card p-6 flex flex-col items-center justify-center group cursor-default"
             >
-              <div className="w-16 h-16 rounded-2xl bg-white/50 dark:bg-slate-800/50 flex items-center justify-center mb-4 shadow-inner group-hover:shadow-md transition-shadow">
-                <div 
-                  className="w-10 h-10 rounded-lg flex items-center justify-center font-bold text-white shadow-lg"
+              <div className="w-16 h-16 rounded-2xl bg-white/50 dark:bg-slate-800/50 flex items-center justify-center mb-4 shadow-inner group-hover:shadow-md transition-shadow relative overflow-hidden">
+                <img
+                  src={`https://cdn.simpleicons.org/${skill.slug}/${skill.color.replace('#', '')}`}
+                  alt={skill.name}
+                  className="w-10 h-10 object-contain group-hover:scale-110 transition-transform z-10"
+                  onError={(e) => {
+                    e.target.onerror = null;
+                    e.target.style.display = 'none';
+                    e.target.nextSibling.style.display = 'flex';
+                  }}
+                />
+                <div
+                  className="absolute inset-0 hidden items-center justify-center font-bold text-white text-xl"
                   style={{ backgroundColor: skill.color }}
                 >
                   {skill.name[0]}
                 </div>
               </div>
               <h3 className="font-semibold text-slate-700 dark:text-slate-200 text-sm md:text-base">{skill.name}</h3>
-              
+
               {/* Progress Indicator */}
               <div className="w-full mt-4 h-1.5 bg-lavender-100 dark:bg-slate-800 rounded-full overflow-hidden">
-                <motion.div 
+                <motion.div
                   initial={{ width: 0 }}
                   whileInView={{ width: `${skill.level}%` }}
                   viewport={{ once: true }}
