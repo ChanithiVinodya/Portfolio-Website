@@ -6,7 +6,7 @@ import { Link } from 'react-scroll';
 const Hero = () => {
   const containerVariants = {
     hidden: { opacity: 0 },
-    visible: { 
+    visible: {
       opacity: 1,
       transition: { staggerChildren: 0.2, delayChildren: 0.3 }
     }
@@ -19,7 +19,7 @@ const Hero = () => {
 
   return (
     <section id="hero" className="min-h-screen flex items-center justify-center pt-20 px-6 relative overflow-hidden">
-      <motion.div 
+      <motion.div
         variants={containerVariants}
         initial="hidden"
         animate="visible"
@@ -27,11 +27,11 @@ const Hero = () => {
       >
         <motion.div variants={itemVariants} className="inline-block px-4 py-1.5 rounded-full glass mb-8">
           <span className="text-sm font-medium text-slate-600 dark:text-slate-300">
-            👋 Available for Summer Internship 2026
+            👋 Available for Internship 2026
           </span>
         </motion.div>
 
-        <motion.h1 
+        <motion.h1
           variants={itemVariants}
           className="text-5xl md:text-8xl font-display font-bold leading-tight mb-6"
         >
@@ -55,11 +55,15 @@ const Hero = () => {
               View Projects <ArrowRight className="w-5 h-5" />
             </button>
           </Link>
-          
+
           <div className="flex gap-4">
-            <button className="btn-outline flex items-center gap-2">
+            <a
+              href="/CV.pdf"
+              download="Chanithi_Vinodya_CV.pdf"
+              className="btn-outline flex items-center gap-2 cursor-pointer"
+            >
               <Download className="w-5 h-5" /> CV
-            </button>
+            </a>
             <Link to="contact" smooth={true} className="cursor-pointer">
               <button className="p-3 rounded-full glass hover:bg-lavender-50 dark:hover:bg-slate-800 transition-colors">
                 <Github className="w-6 h-6 text-slate-700 dark:text-slate-300" />
@@ -70,12 +74,12 @@ const Hero = () => {
       </motion.div>
 
       {/* Hero Decorations */}
-      <motion.div 
+      <motion.div
         animate={{ rotate: 360 }}
         transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
         className="absolute top-[20%] right-[10%] w-64 h-64 border-2 border-lavender-200/30 rounded-full border-dashed hidden lg:block"
       />
-      <motion.div 
+      <motion.div
         animate={{ y: [-10, 10, -10] }}
         transition={{ duration: 4, repeat: Infinity }}
         className="absolute bottom-[20%] left-[10%] w-12 h-12 bg-softPink-200/50 rounded-2xl rotate-12 blur-sm hidden lg:block"
