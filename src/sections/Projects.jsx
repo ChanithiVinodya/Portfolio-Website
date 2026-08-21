@@ -25,6 +25,18 @@ const Projects = () => {
       demo: "#",
       color: "from-softPink-400 to-peach-400",
     },
+
+    {
+      title: "Pulse",
+      description:
+        "A responsive social media web application featuring authentication, posts, comments, likes, follows, and user profiles.",
+      image: "/pulseCover.jpg",
+      tags: ["Express.js", "Node.js", "PostgreSQL", "Prisma", "Neon"],
+      github:
+        "https://github.com/ChanithiVinodya/Pulse---A-Mini-Social-Media-Platform",
+      demo: "#",
+      color: "from-lavender-400 to-mutedBlue-400",
+    },
     {
       title: "NIC-Issuing-Platform",
       description:
